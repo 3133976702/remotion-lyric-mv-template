@@ -39,3 +39,11 @@ npm test   # 校验歌词时间轴与当前句定位逻辑
 ## 许可
 
 MIT
+
+## 主题切换
+
+内置 4 个主题：`midnight`（深蓝金）、`sakura`（樱粉）、`forest`（森绿）、`sunset`（落日橙）。
+
+- 改默认主题：`src/config.js` 里 `CONFIG.theme` 改成主题名；`CONFIG.colors` / `CONFIG.particles` 可局部覆盖主题预设，留空则用预设。
+- 渲染指定主题：每个主题注册了独立 Composition，如 `npx remotion render src/index.jsx LyricMV-sakura out/sakura.mp4`；也可用 input props：`--props='{"theme":"forest"}'`。
+- 新增主题：在 `src/config.js` 的 `THEMES` 里加一项（name/label/colors/particles），Root 会自动注册对应 Composition。
