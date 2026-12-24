@@ -1,0 +1,19 @@
+{
+  "name": "remotion-lyric-mv-template",
+  "version": "1.0.0",
+  "description": "Remotion 歌词 MV 模板：逐句字幕弹簧入场 + 粒子背景",
+  "type": "module",
+  "scripts": {
+    "start": "remotion studio src/index.jsx",
+    "render": "remotion render src/index.jsx LyricMV out/lyric-mv.mp4",
+    "still": "remotion still src/index.jsx LyricMV out/cover.png --frame=90",
+    "test": "node --test tests/config.test.mjs"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@remotion/cli": "^4.0.551",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.551"
+  }
+}
